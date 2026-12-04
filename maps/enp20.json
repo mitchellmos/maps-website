@@ -1,0 +1,130 @@
+[
+  {
+    "name": "Top Players",
+    "filename": "topPlayers.png",
+    "url": "maps/enp20/topPlayers.png",
+    "size": 31237,
+    "world": "enp20",
+    "type": "topPlayers"
+  },
+  {
+    "name": "Top Tribes",
+    "filename": "topTribes.png",
+    "url": "maps/enp20/topTribes.png",
+    "size": 30996,
+    "world": "enp20",
+    "type": "topTribes"
+  },
+  {
+    "name": "Tribe Conquers",
+    "filename": "topConqTribes.png",
+    "url": "maps/enp20/topConqTribes.png",
+    "size": 32697,
+    "world": "enp20",
+    "type": "topConqTribes"
+  },
+  {
+    "name": "Tribe Losses",
+    "filename": "topLossTribes.png",
+    "url": "maps/enp20/topLossTribes.png",
+    "size": 32593,
+    "world": "enp20",
+    "type": "topLossTribes"
+  },
+  {
+    "name": "Top OD Tribes",
+    "filename": "topODTribes.png",
+    "url": "maps/enp20/topODTribes.png",
+    "size": 31365,
+    "world": "enp20",
+    "type": "topODTribes"
+  },
+  {
+    "name": "Top ODA Tribes",
+    "filename": "topODATribes.png",
+    "url": "maps/enp20/topODATribes.png",
+    "size": 31596,
+    "world": "enp20",
+    "type": "topODATribes"
+  },
+  {
+    "name": "Top ODD Tribes",
+    "filename": "topODDTribes.png",
+    "url": "maps/enp20/topODDTribes.png",
+    "size": 31564,
+    "world": "enp20",
+    "type": "topODDTribes"
+  },
+  {
+    "name": "Player Conquers",
+    "filename": "topConqPlayers.png",
+    "url": "maps/enp20/topConqPlayers.png",
+    "size": 32779,
+    "world": "enp20",
+    "type": "topConqPlayers"
+  },
+  {
+    "name": "Player Losses",
+    "filename": "topLossPlayers.png",
+    "url": "maps/enp20/topLossPlayers.png",
+    "size": 32683,
+    "world": "enp20",
+    "type": "topLossPlayers"
+  },
+  {
+    "name": "Top OD Players",
+    "filename": "topODPlayers.png",
+    "url": "maps/enp20/topODPlayers.png",
+    "size": 31475,
+    "world": "enp20",
+    "type": "topODPlayers"
+  },
+  {
+    "name": "Top ODA Players",
+    "filename": "topODAPlayers.png",
+    "url": "maps/enp20/topODAPlayers.png",
+    "size": 31765,
+    "world": "enp20",
+    "type": "topODAPlayers"
+  },
+  {
+    "name": "Top ODD Players",
+    "filename": "topODDPlayers.png",
+    "url": "maps/enp20/topODDPlayers.png",
+    "size": 31753,
+    "world": "enp20",
+    "type": "topODDPlayers"
+  },
+  {
+    "name": "Top ODS Players",
+    "filename": "topODSPlayers.png",
+    "url": "maps/enp20/topODSPlayers.png",
+    "size": 31747,
+    "world": "enp20",
+    "type": "topODSPlayers"
+  },
+  {
+    "name": "Barbarians",
+    "filename": "barbarians.png",
+    "url": "maps/enp20/barbarians.png",
+    "size": 30038,
+    "world": "enp20",
+    "type": "barbarians"
+  },
+  {
+    "name": "Player Dominance",
+    "filename": "topDominancePlayers.png",
+    "url": "maps/enp20/topDominancePlayers.png",
+    "size": 31259,
+    "world": "enp20",
+    "type": "topDominancePlayers"
+  },
+  {
+    "name": "Tribe Dominance",
+    "filename": "topDominanceTribes.png",
+    "url": "maps/enp20/topDominanceTribes.png",
+    "size": 31073,
+    "world": "enp20",
+    "type": "topDominanceTribes"
+  }
+]
