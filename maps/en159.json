@@ -3,7 +3,7 @@
     "name": "Top Players",
     "filename": "topPlayers.png",
     "url": "maps/en159/topPlayers.png",
-    "size": 77300,
+    "size": 78805,
     "world": "en159",
     "type": "topPlayers"
   },
@@ -11,7 +11,7 @@
     "name": "Top Tribes",
     "filename": "topTribes.png",
     "url": "maps/en159/topTribes.png",
-    "size": 79008,
+    "size": 79406,
     "world": "en159",
     "type": "topTribes"
   },
@@ -19,7 +19,7 @@
     "name": "Tribe Conquers",
     "filename": "topConqTribes.png",
     "url": "maps/en159/topConqTribes.png",
-    "size": 58110,
+    "size": 60282,
     "world": "en159",
     "type": "topConqTribes"
   },
@@ -27,7 +27,7 @@
     "name": "Tribe Losses",
     "filename": "topLossTribes.png",
     "url": "maps/en159/topLossTribes.png",
-    "size": 22939,
+    "size": 25744,
     "world": "en159",
     "type": "topLossTribes"
   },
@@ -35,7 +35,7 @@
     "name": "Top OD Tribes",
     "filename": "topODTribes.png",
     "url": "maps/en159/topODTribes.png",
-    "size": 73032,
+    "size": 72640,
     "world": "en159",
     "type": "topODTribes"
   },
@@ -43,7 +43,7 @@
     "name": "Top ODA Tribes",
     "filename": "topODATribes.png",
     "url": "maps/en159/topODATribes.png",
-    "size": 75857,
+    "size": 76392,
     "world": "en159",
     "type": "topODATribes"
   },
@@ -51,7 +51,7 @@
     "name": "Top ODD Tribes",
     "filename": "topODDTribes.png",
     "url": "maps/en159/topODDTribes.png",
-    "size": 68118,
+    "size": 71364,
     "world": "en159",
     "type": "topODDTribes"
   },
@@ -59,7 +59,7 @@
     "name": "Player Conquers",
     "filename": "topConqPlayers.png",
     "url": "maps/en159/topConqPlayers.png",
-    "size": 76024,
+    "size": 77176,
     "world": "en159",
     "type": "topConqPlayers"
   },
@@ -67,7 +67,7 @@
     "name": "Player Losses",
     "filename": "topLossPlayers.png",
     "url": "maps/en159/topLossPlayers.png",
-    "size": 36163,
+    "size": 53137,
     "world": "en159",
     "type": "topLossPlayers"
   },
@@ -75,7 +75,7 @@
     "name": "Top OD Players",
     "filename": "topODPlayers.png",
     "url": "maps/en159/topODPlayers.png",
-    "size": 71608,
+    "size": 69637,
     "world": "en159",
     "type": "topODPlayers"
   },
@@ -83,7 +83,7 @@
     "name": "Top ODA Players",
     "filename": "topODAPlayers.png",
     "url": "maps/en159/topODAPlayers.png",
-    "size": 74253,
+    "size": 72909,
     "world": "en159",
     "type": "topODAPlayers"
   },
@@ -91,7 +91,7 @@
     "name": "Top ODD Players",
     "filename": "topODDPlayers.png",
     "url": "maps/en159/topODDPlayers.png",
-    "size": 72348,
+    "size": 73508,
     "world": "en159",
     "type": "topODDPlayers"
   },
@@ -99,7 +99,7 @@
     "name": "Top ODS Players",
     "filename": "topODSPlayers.png",
     "url": "maps/en159/topODSPlayers.png",
-    "size": 58610,
+    "size": 68182,
     "world": "en159",
     "type": "topODSPlayers"
   },
@@ -107,7 +107,7 @@
     "name": "Barbarians",
     "filename": "barbarians.png",
     "url": "maps/en159/barbarians.png",
-    "size": 70994,
+    "size": 71230,
     "world": "en159",
     "type": "barbarians"
   },
@@ -115,7 +115,7 @@
     "name": "Player Dominance",
     "filename": "topDominancePlayers.png",
     "url": "maps/en159/topDominancePlayers.png",
-    "size": 44584,
+    "size": 44829,
     "world": "en159",
     "type": "topDominancePlayers"
   },
@@ -123,7 +123,7 @@
     "name": "Tribe Dominance",
     "filename": "topDominanceTribes.png",
     "url": "maps/en159/topDominanceTribes.png",
-    "size": 39427,
+    "size": 39909,
     "world": "en159",
     "type": "topDominanceTribes"
   }
