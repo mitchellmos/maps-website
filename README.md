@@ -1,121 +1,45 @@
-# TribalWars Maps Website
+# Superdog Maps
 
-A simple static website to display daily updated TribalWars map PNG files for multiple worlds.
+A static website for exploring Tribal Wars maps across English-language worlds. Visitors can browse player and tribe rankings, compare recent village gains and losses, and open full-size maps from each world’s gallery.
 
-## Features
+[Open the live site](https://superdogmaps.com/) · [World registry](https://github.com/mitchellmos/tribalwars-config) · [Map generator](https://github.com/mitchellmos/tribalwars-map)
 
-- **Multi-World Support**: Separate pages for each TribalWars world
-- **Clean Navigation**: Easy switching between worlds
-- **Modern Design**: Responsive grid layout with beautiful styling
-- **Modal Image Viewer**: Click any map to view full-size
-- **Automatic Timestamps**: Shows when each map was last updated
-- **Mobile-Friendly**: Works perfectly on all devices
-- **Build-Time Generation**: Consistent templating system for all pages
-- **Shared World Configuration**: Active English worlds are loaded from the central configuration repository
+[![Example tribe map for Tribal Wars World 156](https://raw.githubusercontent.com/mitchellmos/maps-website/80fba6b8f85707d3f7c712483935a5c3c90b8f11/maps/en156/topTribes.png)](https://superdogmaps.com/)
 
-## File Structure
+## How it works
 
-```
-maps-website/
-├── index.html              # Homepage with world selection
-├── enXXX.html              # Generated world map pages (also enc*/enp*)
-├── styles.css              # CSS styling
-├── script.js               # JavaScript functionality
-├── templates/              # HTML templates
-│   ├── header.html         # Common header template
-│   ├── navigation.html     # Navigation template
-│   └── footer.html         # Footer template
-├── scripts/                # Build/management tools
-│   ├── map-config.js       # Standard map type configuration
-│   ├── world-config.js     # External world loader and validation
-│   ├── build.js            # Complete build orchestration
-│   ├── build-pages.js      # Page generator
-│   ├── generate-map-list.js # Map list generator script
-├── maps/                   # Maps directory
-│   ├── <world-id>/        # World-specific PNG files
-│   ├── <world-id>.json    # World-specific map metadata
-│   └── worlds-summary.json # Summary of all worlds
-├── package.json            # Project configuration
-├── .gitignore             # Git ignore rules
-├── LICENSE                 # MIT License
-└── README.md              # This file
-```
+- The [world registry](https://raw.githubusercontent.com/mitchellmos/tribalwars-config/main/worlds.json) supplies the English world list. The build validates the registry before changing generated files.
+- The [map generator](https://github.com/mitchellmos/tribalwars-map) publishes PNGs under `maps/<world-id>/`. Its deployment workflow tests and rebuilds this site before committing the images and generated pages together.
+- Node.js combines HTML templates, world data, and image metadata into static pages and JSON. The browser uses plain JavaScript and CSS for world navigation, map previews, and the full-size image viewer.
 
-## Quick Start
+When a world leaves the registry, the build removes its generated page, metadata, and image directory. Update the registry for world additions, renames, and retirements.
 
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd maps-website
-   ```
+## Run locally
 
-2. **Start local development server**
-   ```bash
-   python3 -m http.server 8000
-   ```
-
-3. **Open in browser**
-   ```
-   http://localhost:8000
-   ```
-
-## Development
-
-### World Configuration
-
-The active world list is owned by the shared configuration file:
-
-[tribalwars-config/worlds.json](https://raw.githubusercontent.com/mitchellmos/tribalwars-config/main/worlds.json)
-
-This repository currently publishes entries whose `market` is `en`. Add, rename, reorder, or retire worlds in the shared configuration repository rather than editing this repository's scripts.
-
-The build requires network access and Node.js 18 or newer. It validates schema version 1 before changing any generated files. If fetching or validation fails, the build stops and does not remove existing world assets.
-
-When a previously managed world disappears from the shared list, a successful build removes its generated HTML page, map JSON, and complete `maps/<world-id>/` PNG directory. Those removals are committed like the other generated output.
-
-### Build
+To browse the committed site, use Python 3.
 
 ```bash
-npm install
+git clone https://github.com/mitchellmos/maps-website.git
+cd maps-website
+python3 -m http.server 8000
+```
+
+Open [localhost:8000](http://localhost:8000/).
+
+To test and regenerate the site, use Node.js 18 or later. The build fetches the live registry.
+
+```bash
 npm test
 npm run build
 ```
 
-### Updating Maps
-
-1. Add new PNG files to the appropriate `maps/<world-id>/` directory.
-2. Run `npm run build` to refresh the active worlds, pages, map metadata, and summary.
-3. Run `npm start` and open `http://localhost:8000` to verify the site locally.
-
-## Map Types
-
-Each world supports these standard map types:
-
-- **Barbarians** - Barbarian village locations
-- **Top Dominance Tribes** - Tribes ranked by dominance
-- **Top Loss Tribes** - Tribes ranked by losses
-- **Top Conquer Tribes** - Tribes ranked by conquests
-- **Top ODD Tribes** - Tribes ranked by ODD (Offensive Defensive Difference)
-- **Top ODA Tribes** - Tribes ranked by ODA (Offensive Defensive Average)
-- **Top OD Tribes** - Tribes ranked by OD (Offensive Defensive)
-- **Top Tribes** - General tribe rankings
-- **Top Dominance Players** - Players ranked by dominance
-- **Top Loss Players** - Players ranked by losses
-- **Top Conquer Players** - Players ranked by conquests
-- **Top ODD Players** - Players ranked by ODD
-- **Top ODA Players** - Players ranked by ODA
-- **Top OD Players** - Players ranked by OD
-- **Top Players** - General player rankings
-
-## Deployment
-
-This is a static website that can be deployed to any static hosting service:
-
-- **Cloudflare Pages** (recommended)
-- **GitHub Pages**
-
-Simply push your code and the hosting service will serve the static files.
+| Path | Role |
+| --- | --- |
+| [`scripts/`](scripts/) | Registry validation, page generation, and map metadata generation. |
+| [`templates/`](templates/) | Shared header, navigation, and footer. |
+| [`maps/`](maps/) | Published map images and generated metadata. |
+| [`test/`](test/) | Registry validation and build tests, including retired-world cleanup. |
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) file for details.
+[MIT](LICENSE). Tribal Wars is a trademark of InnoGames GmbH.
